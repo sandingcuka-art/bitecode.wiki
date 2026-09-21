@@ -1,0 +1,3 @@
+1; one real payment working, then QR checkout, then the digital tab, then loyalty. Keep the last week for polish and the pitch.
+2; Payments without expensive POS hardware, plus low-cost acceptance & Customer loyalty and community-based payment features.
+3; isiXhosa, Afrikaans and English throughout. The shop owner picks a language at signup, and each customer picks theirs on the pay page. Receipts and tab messages follow the customer's language.
